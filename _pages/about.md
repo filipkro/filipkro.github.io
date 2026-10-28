@@ -20,6 +20,7 @@ My PhD is supervised by [Ross D. King](https://www.chalmers.se/en/persons/rossk/
 
 
 ## Other publications
+- *A Modular Micro-Chemostat System for High-Throughput Continuous Cultivations*. Erik Y. Bjurström, **Filip Kronström**, Ronald S. Reiserer, David K. Schaffer, Dmitry A. Markov, John P. Wikswo, Ross D. King, Ievgeniia A. Tiukova. Biotechnology and Bioengineering, 2026. [https://doi.org/10.1002/bit.70430](https://doi.org/10.1002/bit.70430).
 - *Agentic AI integrated with scientific knowledge: laboratory validation in systems biology*. Daniel Brunnsåker, Alexander H. Gower, Prajakta Naval, Erik Y. Bjurström, **Filip Kronström**, Ievgeniia A. Tiukova, Ross D. King. Journal of the Royal Society Interface, 2026. [https://doi.org/10.1098/rsif.2026.0043](https://doi.org/10.1098/rsif.2026.0043).
 - *Ontology-based box embeddings and knowledge graphs for predicting phenotypic traits in Saccharomyces cerevisiae*. **Filip Kronström**, Daniel Brunnsåker, Ievgeniia A. Tiukova, Ross D. King. Conference on Neurosymbolic Learning and Reasoning (NeSy), 2025. [https://openreview.net/forum?id=RUiTmnJrSS](https://openreview.net/forum?id=RUiTmnJrSS).
 - *Evaluation of the Ability of Machine Learning-Models to Assess Postural Orientation Errors During a Single-Leg Squat*. Jenny Älmqvist Nae, Mauri Banega, **Filip Kronström**, Andreas Jakobsson, Mark W. Creaby, Eva Ageberg. JOSPT Methods, 2025 [https://doi.org/10.2519/josptmethods.2024.0086](https://doi.org/10.2519/josptmethods.2024.0086).

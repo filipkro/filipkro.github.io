@@ -14,6 +14,7 @@ I am a final-year PhD student in the Data Science and AI Division of the Departm
 My PhD is supervised by [Ross D. King](https://www.chalmers.se/en/persons/rossk/).
 
 ## Key publications
+- *Knowledge Graph-Based Hypothesis Generation and Experimental Validation in Yeast*. **Filip Kronström**, Erik Y. Bjurström, Ievgeniia A. Tiukova, Ross D. King. Preprint, under review, 2026. [https://doi.org/10.21203/rs.3.rs-11469975/v1](https://doi.org/10.21203/rs.3.rs-11469975/v1).
 - *Hierarchy-Aware Semantic Losses for Knowledge Graph Link Prediction*. **Filip Kronström**, Ross D. King. Conference on Neurosymbolic Learning and Reasoning (NeSy), 2026. [https://doi.org/10.48550/arXiv.2608.22981](https://doi.org/10.48550/arXiv.2608.22981).
 - *Graph Neural Network-Based Hierarchy-Aware Embeddings of Knowledge Graphs: Applications to Yeast Phenotype Prediction*. **Filip Kronström**, Alexander H. Gower, Daniel Brunnsåker, Ievgeniia A. Tiukova, Ross D. King. Neurosymbolic Artificial Intelligence, 2026. [https://doi.org/10.1177/29498732261469314](https://doi.org/10.1177/29498732261469314).
 - *RIMBO - An Ontology for Model Revision Databases*. **Filip Kronström**, Alexander H. Gower, Ievgeniia A. Tiukova & Ross D. King. Discovery Science, 2023. [https://doi.org/10.1007/978-3-031-45275-8_35](https://doi.org/10.1007/978-3-031-45275-8_35).

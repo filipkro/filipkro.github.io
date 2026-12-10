@@ -11,8 +11,8 @@ main:
   - title: "Home"
     url: /
 
-  - title: "Thesis"
-    url: /thesis/
+  # - title: "Thesis"
+  #   url: /thesis/
 
   # - title: "GitHub"
   #   url: https://github.com/filipkro
